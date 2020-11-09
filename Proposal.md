@@ -99,8 +99,16 @@ The above image is the successful detection of border irregularity and color cha
 
 **Section 4.1 Home Interface**
 
+![Home IMAGE](https://github.com/qv6963/CS663/blob/main/Design/Home.jpg)
+
 **Section 4.2 Login Interface**
+
+![Login IMAGE](https://github.com/qv6963/CS663/blob/main/Design/Login-New.jpg)
 
 **Section 4.3 Input Interface**
 
+![INPUT IMAGE](https://github.com/qv6963/CS663/blob/main/Design/INPUT.jpg)
+
 **Section 4.4 Output Interface**
+
+![OUTPUT IMAGE](https://github.com/qv6963/CS663/blob/main/Design/output_new.jpg)
