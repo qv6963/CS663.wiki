@@ -39,3 +39,5 @@ As summary the total images to use are:
 Input of the application will be skin image, which show the disease part visible.
 
 Example:
+
+![INPUT IMAGE](D:\University\Fall 2020\Computer Vision\Skin Diagnosis Application\GUI\Mock-Up Design\INPUT.jpg)
