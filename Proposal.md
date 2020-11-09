@@ -40,7 +40,7 @@ The input of the application will be a skin image, which shows the diseased part
 
 Example:
 
-![INPUT IMAGE](https://github.com/qv6963/CS663/blob/main/Design/INPUT.jpg)
+![INPUT IMAGE](https://github.com/qv6963/CS663/blob/main/Design/section2-input.png)
 
 Input images will be captured with good quality and need to upload into the system. The captured image should be taken from a short-range and not more than 8 inches for better results.
 
@@ -48,11 +48,11 @@ Input images will be captured with good quality and need to upload into the syst
 
 The output will be malign or benign with risk level, certainty and it will display captioning of the diagnostic guidelines. We will provide captions to images and detect features from the images, used in VISUALLY identifying Skin Cancer.
 
-![OUTPUT IMAGE](D:\University\Fall 2020\Computer Vision\Skin Diagnosis Application\GUI\Mock-Up Design\OUTPUT.jpg)
+![OUTPUT IMAGE](https://github.com/qv6963/CS663/blob/main/Design/section2-output.png)
 
 ### Section 3: ALGORITHM – CNN 3-layered Model
 
-![System Diagram IMAGE](D:\University\Fall 2020\Computer Vision\Skin Diagnosis Application\GUI\Mock-Up Design\OUTPUT.jpg)
+![System Diagram IMAGE](https://github.com/qv6963/CS663/blob/main/Design/system-diagram.jpg)
 
 **Section 3.1: OVERVIEW**
 
