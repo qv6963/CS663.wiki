@@ -40,7 +40,7 @@ The input of the application will be a skin image, which shows the diseased part
 
 Example:
 
-![INPUT IMAGE](D:\University\Fall 2020\Computer Vision\Skin Diagnosis Application\GUI\Mock-Up Design\INPUT.jpg)
+![INPUT IMAGE](https://github.com/qv6963/CS663/blob/main/Design/INPUT.jpg)
 
 Input images will be captured with good quality and need to upload into the system. The captured image should be taken from a short-range and not more than 8 inches for better results.
 
