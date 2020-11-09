@@ -91,7 +91,9 @@ We will be using another CNN model for captioning. This [link](https://www.ncbi.
 We will be using a standard database for the development and testing of the proposed system. Thus, by using ensemble features as well as deep learning, predictions can be achieved with a higher rate than previous models. It is also found that Convolution Neural Networks (CNN) performs well as compared to other Neural Networks in the diagnosis of skin diseases. The better outcome achieved to predict and prevent the dermatological diseases using the techniques in CNN as a model, which was trained on using the imbalanced dataset and the default preprocessing of input
 data.
 
-![OUTPUT IMAGE](D:\University\Fall 2020\Computer Vision\Skin Diagnosis Application\GUI\Mock-Up Design\OUTPUT.jpg)
+![Result IMAGE](https://github.com/qv6963/CS663/blob/main/Design/result-1.jpg)
+
+![Result IMAGE](https://github.com/qv6963/CS663/blob/main/Design/result-2.jpg)
 
 The above image is the successful detection of border irregularity and color change of the skin diseases. Which we will use for provides captioning to images and detects feature from the images for visually identifying skin melanoma.
 
